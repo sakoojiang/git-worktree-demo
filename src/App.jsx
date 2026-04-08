@@ -8,6 +8,7 @@ import CallToAction from './components/CallToAction';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
 import CookieConsent from './components/CookieConsent';
+import ThemeToggle from './components/ThemeToggle';
 
 function App() {
     return (
@@ -24,6 +25,7 @@ function App() {
             </main>
             <Footer />
             <CookieConsent />
+            <ThemeToggle />
         </div>
     );
 }
